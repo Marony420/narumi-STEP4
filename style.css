@@ -1,0 +1,76 @@
+body {
+
+    margin: 0;
+  
+    font-family: sans-serif;
+  
+    background-color: #f3f3f3;
+  
+  }
+  
+  .form-box,
+  
+  .confirm-box {
+  
+    width: 420px;
+  
+    margin: 60px auto;
+  
+    padding: 30px;
+  
+    background-color: #fff;
+  
+  }
+  
+  h1 {
+  
+    text-align: center;
+  
+    color: #333;
+  
+  }
+  
+  label {
+  
+    display: block;
+  
+    margin-top: 15px;
+  
+    text-align: left;
+  
+    font-weight: bold;
+  
+  }
+  
+  input,
+  
+  select {
+  
+    width: 100%;
+  
+    padding: 8px;
+  
+    box-sizing: border-box;
+  
+  }
+  
+  button {
+  
+    margin-top: 20px;
+  
+    padding: 8px 16px;
+  
+    background-color: blue;
+  
+    color: white;
+  
+    border: none;
+  
+    cursor: pointer;
+  
+  }
+  
+  .error {
+  
+    color: red;
+  }
